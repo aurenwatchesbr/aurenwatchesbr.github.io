@@ -159,6 +159,18 @@ header{position:sticky;top:0;z-index:30;background:rgba(26,26,26,.82);-webkit-ba
 .about .pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .about .pics div{position:relative;background:#fff;border-radius:6px;aspect-ratio:1/1}
 .about .pics img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain}
+/* missão, visão, valores */
+.mvv{margin-top:clamp(32px,4vw,56px)}
+.mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mv>div{background:#1a1a1a;color:#eee;border-radius:6px;padding:28px 28px 30px}
+.mv .k{display:block;color:var(--gold);font-weight:700;font-size:15px;margin-bottom:10px}
+.mv p{margin:0;font-size:clamp(19px,1.8vw,23px);line-height:1.4;font-weight:500;color:#f3f3f3}
+.vt{font-size:22px;font-weight:700;margin:32px 0 14px}
+.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.vals div{background:#fff;border-radius:6px;padding:22px;display:flex;flex-direction:column;gap:6px;border-top:3px solid var(--gold)}
+.vals b{font-size:18px}.vals span{color:#555;font-size:15px;line-height:1.5}
+@media(max-width:900px){.mv{grid-template-columns:minmax(0,1fr)}.vals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.vals{grid-template-columns:minmax(0,1fr)}}
 /* dúvidas */
 .faq{max-width:860px}
 details{background:#fff;border-radius:6px;margin-bottom:10px;padding:18px 22px}
@@ -214,7 +226,7 @@ footer .copy{border-top:1px solid #2a2a2a;margin-top:32px;padding-top:18px;font-
     </div>
   </div>
   <nav class="menu" id="menu" aria-label="Menu">
-    <a href="#vitrine">Relógios</a><a href="#classic930">Classic 930</a><a href="#black-gold">Black Gold</a><a href="#sobre">Sobre a AUREN</a><a href="#duvidas">Dúvidas</a>
+    <a href="#vitrine">Relógios</a><a href="#classic930">Classic 930</a><a href="#black-gold">Black Gold</a><a href="#sobre">Sobre a AUREN</a><a href="#sobre">Missão e valores</a><a href="#duvidas">Dúvidas</a>
   </nav>
 </header>
 
@@ -322,6 +334,19 @@ footer .copy{border-top:1px solid #2a2a2a;margin-top:32px;padding-top:18px;font-
     <div class="pics">
       <div><img src="prata-preto.webp" alt=""></div><div><img src="preto-dourado.webp" alt=""></div>
       <div><img src="prata-azul.webp" alt=""></div><div><img src="prata-branco.webp" alt=""></div>
+    </div>
+  </div>
+  <div class="wrap mvv">
+    <div class="mv">
+      <div><span class="k">Missão</span><p>Levar elegância ao pulso de mais pessoas, com relógios selecionados, preço justo e atendimento próximo.</p></div>
+      <div><span class="k">Visão</span><p>Ser reconhecida como uma loja de referência em relógios de estilo no Brasil, lembrada pela curadoria e pela confiança, e, no futuro, ter uma linha de relógios com o nosso próprio nome.</p></div>
+    </div>
+    <h3 class="vt">Nossos valores</h3>
+    <div class="vals">
+      <div><b>Curadoria</b><span>Cada relógio passa pela nossa escolha antes de chegar à loja. Só vendemos peças que nós mesmos usaríamos, com bom acabamento e estilo que dura.</span></div>
+      <div><b>Transparência</b><span>Marca, preço, prazo e condições sempre claros, sem letras miúdas. Você sabe exatamente o que está comprando e quando vai receber.</span></div>
+      <div><b>Cuidado</b><span>Do pedido à entrega, cada detalhe importa: conferimos a peça, embalamos com proteção e acompanhamos o envio até chegar às suas mãos.</span></div>
+      <div><b>Proximidade</b><span>Atendimento de gente para gente. Antes ou depois da compra, você fala direto com a AUREN pelo WhatsApp, sem robô e sem burocracia.</span></div>
     </div>
   </div>
 </section>
